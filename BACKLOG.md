@@ -5,7 +5,7 @@
 
 ## 第一身水洗手感（最優先）
 - [x] 第一身視角：PointerLockControls，滑鼠／手指轉頭
-- [ ] 按住 pointerdown 噴水，由槍口射粒子
+- [x] 按住 pointerdown 噴水，由槍口射粒子
 - [ ] 污漬 render target：噴到邊擦走邊
 - [ ] 泡沫層：先噴白沫再刷走
 - [ ] 車身 clearcoat 反光材質 + 環境光
@@ -31,4 +31,5 @@
 - [ ] 多倫多／溫哥華落雪街景
 - [ ] 對手 AI 減價挖人
 - [ ] 上市 IPO 模擬
+
 
